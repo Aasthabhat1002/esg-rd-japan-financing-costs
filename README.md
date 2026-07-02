@@ -1,6 +1,6 @@
 # How Does ESG-Focused R&D Influence the Cost of Equity and Debt for Japan's Technology Firms?
 
-Group research project, 2026. Joint work with two co-authors (student IDs 5730935 and 5749621).
+Group research project, 2026. Joint work with two co-authors.
 
 ## Question
 
